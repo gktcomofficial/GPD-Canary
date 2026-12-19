@@ -1,0 +1,35 @@
+Start testing: Dec 17 18:05 Türkiye Standart Saati
+----------------------------------------------------------
+5/8 Testing: ToolchainDetectorTests
+5/8 Test: ToolchainDetectorTests
+Command: "C:/Users/Bruger/Desktop/GPD-Canary/build/release/source/runtime/GokturkToolchainDetectorTests.exe"
+Directory: C:/Users/Bruger/Desktop/GPD-Canary/build/release/source/runtime
+"ToolchainDetectorTests" start time: Dec 17 18:05 Türkiye Standart Saati
+Output:
+----------------------------------------------------------
+ToolchainDetector tests passed.
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"ToolchainDetectorTests" end time: Dec 17 18:05 Türkiye Standart Saati
+"ToolchainDetectorTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/8 Testing: ToolchainVerifierTests
+6/8 Test: ToolchainVerifierTests
+Command: "C:/Users/Bruger/Desktop/GPD-Canary/build/release/source/runtime/GokturkToolchainVerifierTests.exe"
+Directory: C:/Users/Bruger/Desktop/GPD-Canary/build/release/source/runtime
+"ToolchainVerifierTests" start time: Dec 17 18:05 Türkiye Standart Saati
+Output:
+----------------------------------------------------------
+ToolchainVerifier tests passed.
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"ToolchainVerifierTests" end time: Dec 17 18:05 Türkiye Standart Saati
+"ToolchainVerifierTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 17 18:05 Türkiye Standart Saati

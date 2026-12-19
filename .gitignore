@@ -1,61 +1,10 @@
-﻿# Build outputs
-/build/
-/bin/
-/out/
-/dist/
-
-# Backups
-/backup/
-/backups/
-*.bak
-*.backup
-
-# CMake
-CMakeFiles/
-CMakeCache.txt
-CMakeUserPresets.json
-cmake_install.cmake
-CTestTestfile.cmake
-build.ninja
-.ninja_deps
-.ninja_log
-_deps/
-
-# Compiled files
-*.obj
-*.o
-*.pdb
-*.ilk
-*.exp
-*.dll
-*.exe
-*.lib
-*.a
-
-# Qt generated files
-moc_*.cpp
-qrc_*.cpp
-ui_*.h
-*.pro.user
-
-# IDE
-.vs/
-.idea/
-.vscode/
-
-# Temporary files
-*.tmp
-*.temp
-*.swp
-*.log
-
-# Operating system
-.DS_Store
-Thumbs.db
-Desktop.ini
+﻿# Backup directories
+**/backup/
+**/backups/
 
 # Backup files
 *.bak
+*.backup
 *.bak-*
 *.before-*
 *.fixbak

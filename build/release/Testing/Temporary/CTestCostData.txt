@@ -1,0 +1,9 @@
+CompatibilityPolicyLoaderTests 27 0.00290557
+ValidatorTests 25 0.00350371
+RuntimeEngineTests 23 0.00225169
+ProcessClientIntegrationTests 20 0.00519159
+ToolchainRegistryTests 19 0.00477441
+ToolchainDetectorTests 19 0.0051307
+ProcessRunnerTests 13 0.144631
+ToolchainVerifierTests 2 0.0471938
+---

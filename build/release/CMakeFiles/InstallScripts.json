@@ -1,0 +1,17 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Bruger/Desktop/GPD-Canary/build/release/cmake_install.cmake",
+		"C:/Users/Bruger/Desktop/GPD-Canary/build/release/source/cmake_install.cmake",
+		"C:/Users/Bruger/Desktop/GPD-Canary/build/release/source/core/cmake_install.cmake",
+		"C:/Users/Bruger/Desktop/GPD-Canary/build/release/source/runtime/cmake_install.cmake",
+		"C:/Users/Bruger/Desktop/GPD-Canary/build/release/_deps/nlohmann_json-build/cmake_install.cmake",
+		"C:/Users/Bruger/Desktop/GPD-Canary/build/release/source/menu/cmake_install.cmake",
+		"C:/Users/Bruger/Desktop/GPD-Canary/build/release/source/profile/cmake_install.cmake",
+		"C:/Users/Bruger/Desktop/GPD-Canary/build/release/source/explorer/cmake_install.cmake",
+		"C:/Users/Bruger/Desktop/GPD-Canary/build/release/source/editor/cmake_install.cmake",
+		"C:/Users/Bruger/Desktop/GPD-Canary/build/release/source/welcome/cmake_install.cmake",
+		"C:/Users/Bruger/Desktop/GPD-Canary/build/release/source/application/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

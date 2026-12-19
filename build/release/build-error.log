@@ -1,0 +1,8 @@
+﻿[1/26] Linking CXX shared library C:\Users\Bruger\Desktop\GPD-Build\bin\gokturkmenu.dll
+FAILED: [code=1] C:/Users/Bruger/Desktop/GPD-Build/bin/gokturkmenu.dll lib/libgokturkmenu.dll.a 
+C:\WINDOWS\system32\cmd.exe /C "cd . && C:\msys64\ucrt64\bin\c++.exe -O3 -DNDEBUG  -shared -o C:\Users\Bruger\Desktop\GPD-Build\bin\gokturkmenu.dll -Wl,--out-implib,lib\libgokturkmenu.dll.a -Wl,--major-image-version,0,--minor-image-version,0 source/menu/CMakeFiles/GokturkMenu.dir/GokturkMenu_autogen/mocs_compilation.cpp.obj source/menu/CMakeFiles/GokturkMenu.dir/src/MenuApi.cpp.obj  C:/msys64/ucrt64/lib/libQt6Widgets.dll.a  C:/msys64/ucrt64/lib/libQt6Gui.dll.a  C:/msys64/ucrt64/lib/libQt6Core.dll.a  -lmpr  -luserenv  -ld3d11  -ldxgi  -ldxguid  -ld3d12  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot open output file C:\Users\Bruger\Desktop\GPD-Build\bin\gokturkmenu.dll: Permission denied
+collect2.exe: error: ld returned 1 exit status
+[2/26] Linking CXX shared library C:\Users\Bruger\Desktop\GPD-Build\bin\libGokturkRuntime.dll
+ninja: build stopped: subcommand failed.
+

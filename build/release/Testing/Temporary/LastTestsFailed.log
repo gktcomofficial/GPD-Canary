@@ -1,0 +1,7 @@
+1:CompatibilityPolicyLoaderTests
+2:ValidatorTests
+3:RuntimeEngineTests
+4:ToolchainRegistryTests
+5:ToolchainDetectorTests
+6:ProcessClientIntegrationTests
+7:ProcessRunnerTests

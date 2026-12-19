@@ -1,0 +1,10 @@
+GokturkRuntimeTests_autogen/timestamp: \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/ExternalProject/shared_internal_commands.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/FetchContent.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/FetchContent/CMakeLists.cmake.in \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/FindGit.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/FindPackageMessage.cmake \
+	C:/Users/Bruger/Desktop/GPD-Canary/source/runtime/CMakeLists.txt \
+	C:/Users/Bruger/Desktop/GPD-Canary/source/runtime/tests/CompatibilityPolicyLoaderTests.cpp \
+	C:/Program\ Files/CMake/bin/cmake.exe
