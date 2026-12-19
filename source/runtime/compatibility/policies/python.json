@@ -1,0 +1,17 @@
+﻿{
+  "technology": "Python",
+  "description": "Python runtime compatibility policy",
+  "enabled": true,
+  "versionRules": [
+    {
+      "minimum": "3.10.0",
+      "maximum": "3.14.999",
+      "status": "FullySupported"
+    },
+    {
+      "minimum": "3.8.0",
+      "maximum": "3.9.999",
+      "status": "Deprecated"
+    }
+  ]
+}

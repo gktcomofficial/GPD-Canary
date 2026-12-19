@@ -1,0 +1,27 @@
+﻿{
+  "technology": "C++",
+  "description": "C++ language standard compatibility policy",
+  "enabled": true,
+  "versionRules": [
+    {
+      "minimum": "17.0.0",
+      "maximum": "17.999.999",
+      "status": "FullySupported"
+    },
+    {
+      "minimum": "20.0.0",
+      "maximum": "20.999.999",
+      "status": "FullySupported"
+    },
+    {
+      "minimum": "23.0.0",
+      "maximum": "23.999.999",
+      "status": "FullySupported"
+    },
+    {
+      "minimum": "26.0.0",
+      "maximum": "26.999.999",
+      "status": "DetectionOnly"
+    }
+  ]
+}

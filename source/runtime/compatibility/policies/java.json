@@ -1,0 +1,12 @@
+{
+  "technology": "Java",
+  "description": "Java JDK compatibility policy",
+  "enabled": true,
+  "versionRules": [
+    {
+      "minimum": "25.0.0",
+      "maximum": "25.999.999",
+      "status": "FullySupported"
+    }
+  ]
+}
