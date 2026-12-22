@@ -2,102 +2,98 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/GÖKTÜRK-STUDIO-D1D1D6?style=for-the-badge&labelColor=171717" alt="Göktürk Studio">
+<img src="https://img.shields.io/badge/GÖKTÜRK-STUDIO-FFFFFF?style=for-the-badge&labelColor=24243A" alt="Göktürk Studio">
+
+<br><br>
+
+# Göktürk Studio
+
+### Modern Yazılım Geliştirme Platformu
+
+**Üretkenlik · Yenilik · Geliştirme · Teknoloji**
+
+Yazılım geliştirme süreçlerini bütünleşik bir deneyim altında buluşturmak amacıyla geliştirilen modern masaüstü platformu.
 
 <br>
-<br>
 
-# GÖKTÜRK STUDIO
+<img src="https://img.shields.io/badge/SÜRÜM-0.1.0-6366F1?style=for-the-badge" alt="Sürüm">
+<img src="https://img.shields.io/badge/PROJE-AKTİF%20GELİŞTİRME-0EA5E9?style=for-the-badge" alt="Aktif geliştirme">
+<img src="https://img.shields.io/badge/TELİF-2026-8B5CF6?style=for-the-badge" alt="Telif 2026">
 
-### Yeni Nesil Yazılım Geliştirme Deneyimi
+<br><br>
 
-**Bir geliştirme ortamından daha fazlası.**
-
-Yazılım geliştirme süreçlerini tek bir çatı altında birleştirmek amacıyla
-tasarlanan modern ve genişletilebilir masaüstü platformu.
-
-<br>
-
-<img src="https://img.shields.io/badge/PRODUCT-Göktürk%20Studio-242426?style=flat-square" alt="Product">
-<img src="https://img.shields.io/badge/VERSION-0.1.0-242426?style=flat-square" alt="Version">
-<img src="https://img.shields.io/badge/STATUS-Development-242426?style=flat-square" alt="Status">
-
-<br>
-<br>
-
-[Özellikler](#-ürün-özellikleri) ·
+[Proje Hakkında](#-proje-hakkında) ·
+[Özellikler](#-özellikler) ·
 [Vizyon](#-proje-vizyonu) ·
-[Geliştirme](#-geliştirme-süreci) ·
-[Kullanım Hakları](#-kullanım-hakları)
+[Lisans](#-fikrî-mülkiyet-hakları-ve-lisans)
 
 <br>
 
-</div>
-
 ---
 
-<div align="center">
-
-## TEK PLATFORM. SINIRSIZ GELİŞTİRME İMKÂNI.
+### BİR FİKİRDEN DAHA FAZLASI.
+### BİR GELİŞTİRME PLATFORMU.
 
 </div>
 
-Göktürk Studio, yazılım geliştirme deneyimini daha bütünleşik, düzenli ve verimli hâle getirmek amacıyla geliştirilen bir masaüstü yazılım platformudur.
+## <img src="https://img.shields.io/badge/01-PROJE%20HAKKINDA-2563EB?style=flat-square" alt="01"> Proje Hakkında
 
-Kod düzenleme, proje dosyalarının yönetimi ve programlama dillerinin çalışma süreçlerini ortak bir kullanıcı deneyiminde buluşturmayı hedefler.
+**Göktürk Studio**, yazılım geliştirme süreçlerini tek bir masaüstü ortamında bir araya getirmek amacıyla geliştirilen bir yazılım platformudur.
 
-Proje; sürdürülebilir yazılım geliştirme ilkeleri, genişletilebilir altyapı ve modern masaüstü uygulama yaklaşımı doğrultusunda tasarlanmaktadır.
+Proje; kod düzenleme, proje dosyalarının yönetimi ve programlama dilleriyle çalışma süreçlerini bütünleşik bir kullanıcı deneyimi içerisinde sunmayı hedeflemektedir.
+
+Modern arayüz anlayışı, genişletilebilir yapısı ve sürdürülebilir geliştirme yaklaşımıyla sürekli geliştirilmektedir.
 
 ---
 
-## ◈ Ürün Özellikleri
+## <img src="https://img.shields.io/badge/02-ÜRÜN%20ÖZELLİKLERİ-7C3AED?style=flat-square" alt="02"> Özellikler
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>01 · Geliştirme Alanı</h3>
+<h3>🖥️ Geliştirme Alanı</h3>
 
-Entegre kod düzenleme deneyimi ve çoklu sekme yaklaşımıyla düzenli bir çalışma alanı sunmayı amaçlar.
-
-</td>
-<td width="50%" valign="top">
-
-<h3>02 · Proje Yönetimi</h3>
-
-Proje dosyalarının ve klasörlerinin tek bir arayüz üzerinden görüntülenmesini ve yönetilmesini sağlar.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>03 · Çalışma Zamanı</h3>
-
-Programların çalıştırılması, süreçlerin yönetilmesi ve sonuçların görüntülenmesi için çalışma zamanı altyapısı sunar.
+Kod düzenleme ve çoklu sekme desteğiyle düzenli bir çalışma ortamı.
 
 </td>
 <td width="50%" valign="top">
 
-<h3>04 · Geliştirme Araçları</h3>
+<h3>📁 Proje Yönetimi</h3>
 
-Kod geliştirme sürecini destekleyen araçların ortak bir masaüstü deneyiminde bir araya getirilmesini hedefler.
+Dosya ve klasörlerin bütünleşik proje gezgini üzerinden görüntülenmesi.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3>05 · Kullanıcı Deneyimi</h3>
+<h3>⚙️ Çalışma Zamanı</h3>
 
-Koyu renk teması, çok panelli çalışma alanı ve sade arayüz anlayışıyla tasarlanmıştır.
+Programların çalıştırılması ve süreç çıktılarının görüntülenmesine yönelik altyapı.
 
 </td>
 <td width="50%" valign="top">
 
-<h3>06 · Genişletilebilirlik</h3>
+<h3>🎨 Kullanıcı Arayüzü</h3>
 
-Yeni özelliklerin ve geliştirme yeteneklerinin zaman içerisinde sisteme entegre edilebilmesini hedefler.
+Koyu tema, çok panelli çalışma alanı ve sade tasarım yaklaşımı.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🧩 Genişletilebilirlik</h3>
+
+Yeni geliştirme özelliklerinin aşamalı olarak sisteme kazandırılmasını hedefleyen yaklaşım.
+
+</td>
+<td width="50%" valign="top">
+
+<h3>⌨️ Geliştirme Deneyimi</h3>
+
+Kod yazma ve proje üzerinde çalışma süreçlerini tek ortamda birleştirme hedefi.
 
 </td>
 </tr>
@@ -105,50 +101,38 @@ Yeni özelliklerin ve geliştirme yeteneklerinin zaman içerisinde sisteme enteg
 
 ---
 
-## ◈ Teknoloji Kimliği
+## <img src="https://img.shields.io/badge/03-PROJE%20VİZYONU-0891B2?style=flat-square" alt="03"> Proje Vizyonu
+
+Göktürk Studio'nun temel vizyonu, yazılım geliştirme süreçlerini daha bütünleşik, erişilebilir ve sürdürülebilir hâle getiren kapsamlı bir geliştirme platformu oluşturmaktır.
+
+Bu doğrultuda aşağıdaki hedefler benimsenmektedir:
+
+- Gelişmiş kod düzenleme deneyimi sunmak.
+- Programlama dili desteğini genişletmek.
+- Çalışma zamanı yeteneklerini geliştirmek.
+- Proje yönetimi özelliklerini iyileştirmek.
+- Kullanıcı deneyimini sürekli geliştirmek.
+- Uzun vadeli ve sürdürülebilir bir yazılım platformu oluşturmak.
+
+---
+
+## <img src="https://img.shields.io/badge/04-GELİŞTİRME%20DURUMU-D97706?style=flat-square" alt="04"> Geliştirme Süreci
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/C%2B%2B-23-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++23">
-<img src="https://img.shields.io/badge/Qt-6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt 6">
-<img src="https://img.shields.io/badge/Python-Runtime-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/CMake-Build-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake">
+<img src="https://img.shields.io/badge/DEVELOPMENT-ACTIVE-16A34A?style=for-the-badge" alt="Aktif geliştirme">
 
 </div>
 
-Göktürk Studio, modern C++ geliştirme yaklaşımı ve Qt tabanlı masaüstü uygulama teknolojileri üzerine inşa edilmektedir.
+Göktürk Studio aktif geliştirme aşamasındadır.
+
+Projenin işlevselliğini, kararlılığını, performansını ve kullanıcı deneyimini iyileştirmeye yönelik çalışmalar sürdürülmektedir.
+
+Yeni özellikler ve geliştirmeler, projenin ilerleme süreci doğrultusunda aşamalı olarak yayımlanacaktır.
 
 ---
 
-## ◈ Proje Vizyonu
-
-Göktürk Studio'nun temel hedefi, yazılım geliştirme süreçlerinde ihtiyaç duyulan araçları bütünleşik bir ortamda sunabilen, sürdürülebilir ve genişletilebilir bir platform oluşturmaktır.
-
-Uzun vadeli geliştirme hedefleri:
-
-- Daha kapsamlı programlama dili desteği.
-- Gelişmiş kod düzenleme yetenekleri.
-- Geliştirilmiş çalışma zamanı yönetimi.
-- Daha kapsamlı proje yönetimi özellikleri.
-- Kullanıcı deneyiminin sürekli iyileştirilmesi.
-
----
-
-## ◈ Geliştirme Süreci
-
-<blockquote>
-
-**Aktif geliştirme aşamasındadır.**
-
-Göktürk Studio'nun işlevselliğini, kararlılığını, performansını ve kullanıcı deneyimini geliştirmeye yönelik çalışmalar devam etmektedir.
-
-</blockquote>
-
-Projenin özellikleri geliştirme süreci içerisinde aşamalı olarak genişletilecektir. Bu nedenle mevcut sürümdeki işlevler ile gelecekte planlanan özellikler birbirinden ayrı değerlendirilmelidir.
-
----
-
-## ◈ Kullanım Hakları ve Kısıtlamalar
+## <img src="https://img.shields.io/badge/05-FİKRÎ%20MÜLKİYET%20VE%20LİSANS-9333EA?style=flat-square" alt="05"> Fikrî Mülkiyet Hakları ve Lisans
 
 Göktürk Studio ve Göktürk Programlama Dili kapsamında geliştirilen yazılım, kaynak kodları, tasarım unsurları ve ilgili dokümantasyon üzerindeki fikrî ve sınai haklar, ilgili hak sahiplerine aittir.
 
@@ -156,11 +140,11 @@ Hak sahibinin önceden verilmiş yazılı izni bulunmaksızın söz konusu mater
 
 Bu kapsamda gerçekleştirilecek kullanım ve paylaşım faaliyetleri, yürürlükteki mevzuat ve hak sahibinin yazılı iznine tabidir.
 
----
+<br>
 
 <div align="center">
 
-## ◈ LİSANS VE TELİF HAKLARI
+<img src="https://img.shields.io/badge/ALL%20RIGHTS%20RESERVED-2026-7C3AED?style=for-the-badge" alt="Tüm hakları saklıdır">
 
 © 2026 Göktürk Programlama Dili. Bu yazılım ve kaynak kodları 5846 sayılı Fikir ve Sanat Eserleri Kanunu kapsamında bilgisayar programı olarak koruma altındadır. İzinsiz kopyalanamaz, çoğaltılamaz ve dağıtılamaz.
 
@@ -170,8 +154,10 @@ Bu kapsamda gerçekleştirilecek kullanım ve paylaşım faaliyetleri, yürürl�
 
 ---
 
-<sub>GÖKTÜRK STUDIO · Göktürk Programlama Dili</sub>
+**GÖKTÜRK STUDIO**
 
-<sub>Modern yazılım geliştirme için tasarlanmıştır.</sub>
+<sub>Göktürk Programlama Dili tarafından geliştirilmektedir.</sub>
+
+<sub>© 2026 · Tüm hakları saklıdır.</sub>
 
 </div>
