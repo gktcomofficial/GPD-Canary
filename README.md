@@ -29,4 +29,4 @@ Proje aktif geliştirme aşamasındadır.
 
 ## Lisans
 
-Tüm hakları saklıdır. Proje herhangi bir açık kaynak lisansı kapsamında yayımlanmamaktadır.
+© 2026 Göktürk Programlama Dili. Bu yazılım ve kaynak kodları 5846 sayılı Fikir ve Sanat Eserleri Kanunu kapsamında bilgisayar programı olarak koruma altındadır. İzinsiz kopyalanamaz, çoğaltılamaz ve dağıtılamaz.
