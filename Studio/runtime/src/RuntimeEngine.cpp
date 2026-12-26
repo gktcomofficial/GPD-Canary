@@ -1,11 +1,19 @@
 ﻿#include "gokturk/runtime/RuntimeEngine.hpp"
 
 #include "gokturk/runtime/validation/Validator.hpp"
+#include "gokturk/runtime/process/ProcessRunner.hpp"
+#include "gokturk/runtime/toolchain/ToolchainDetector.hpp"
+#include "gokturk/runtime/toolchain/ToolchainVerifier.hpp"
 
+#include <algorithm>
 #include <condition_variable>
 #include <exception>
+#include <filesystem>
 #include <mutex>
+#include <optional>
+#include <string>
 #include <utility>
+#include <vector>
 
 namespace Gokturk::Runtime
 {
@@ -40,11 +48,96 @@ namespace Gokturk::Runtime
 
             return result;
         }
+
+        [[nodiscard]]
+        std::string pathToUtf8(
+            const std::filesystem::path& path)
+        {
+            const auto value = path.u8string();
+
+            return std::string(
+                reinterpret_cast<const char*>(value.data()),
+                value.size()
+            );
+        }
+
+        [[nodiscard]]
+        ErrorCode mapProcessError(
+            Process::ProcessRunErrorCode code)
+        {
+            using ProcessError = Process::ProcessRunErrorCode;
+
+            switch (code)
+            {
+                case ProcessError::InvalidRequest:
+                    return ErrorCode::InvalidRequest;
+
+                case ProcessError::StartFailed:
+                    return ErrorCode::ProcessStartFailed;
+
+                case ProcessError::Timeout:
+                    return ErrorCode::ProcessTimeout;
+
+                case ProcessError::InternalError:
+                    return ErrorCode::InternalError;
+
+                case ProcessError::None:
+                    return ErrorCode::None;
+
+                default:
+                    return ErrorCode::ProcessExecutionFailed;
+            }
+        }
     }
 
     class RuntimeEngine::Impl
     {
     public:
+        Impl()
+        {
+            ToolchainDetector detector(m_toolchainRegistry);
+            (void)detector.detect();
+
+            ToolchainVerifier verifier;
+
+            auto detected =
+                m_toolchainRegistry.getToolchains(Language::Python);
+
+            for (auto& toolchain : detected)
+            {
+                if (verifier.verify(toolchain).succeeded)
+                {
+                    m_pythonInterpreters.push_back(
+                        std::move(toolchain)
+                    );
+                }
+            }
+
+            std::sort(
+                m_pythonInterpreters.begin(),
+                m_pythonInterpreters.end(),
+                [](const ToolchainDescriptor& left,
+                   const ToolchainDescriptor& right)
+                {
+                    const auto priority = [](const std::string& id)
+                    {
+                        if (id.starts_with("python-launcher:"))
+                            return 0;
+
+                        if (id.starts_with("python:"))
+                            return 1;
+
+                        if (id.starts_with("python3:"))
+                            return 2;
+
+                        return 3;
+                    };
+
+                    return priority(left.id) < priority(right.id);
+                }
+            );
+        }
+
         [[nodiscard]]
         RuntimeResult execute(const RuntimeRequest& request)
         {
@@ -70,10 +163,98 @@ namespace Gokturk::Runtime
                 );
             }
 
-            return makeErrorResult(
-                ErrorCode::ConfigurationError,
-                "Process execution backend is not connected yet."
+            if (request.language != Language::Python)
+            {
+                return makeErrorResult(
+                    ErrorCode::UnsupportedLanguage,
+                    "This runtime execution backend currently supports Python only."
+                );
+            }
+
+            if (m_pythonInterpreters.empty())
+            {
+                return makeErrorResult(
+                    ErrorCode::ToolchainNotFound,
+                    "No verified Python interpreter was found in PATH.",
+                    "ToolchainDetector"
+                );
+            }
+
+            const auto& interpreter = m_pythonInterpreters.front();
+
+            Process::ProcessRunRequest processRequest;
+            processRequest.executablePath =
+                interpreter.executablePath;
+
+            processRequest.arguments =
+                interpreter.defaultArguments;
+
+            processRequest.arguments.push_back(
+                pathToUtf8(request.sourceFile)
             );
+
+            processRequest.arguments.insert(
+                processRequest.arguments.end(),
+                request.arguments.begin(),
+                request.arguments.end()
+            );
+
+            processRequest.workingDirectory =
+                request.workingDirectory.empty()
+                    ? request.sourceFile.parent_path()
+                    : request.workingDirectory;
+
+            processRequest.timeout = request.timeout;
+
+            processRequest.maxOutputBytes =
+                4 * 1024 * 1024;
+
+            Process::ProcessRunner runner;
+
+            auto processResult = runner.run(processRequest);
+
+            if (!processResult)
+            {
+                RuntimeResult result;
+
+                result.timedOut =
+                    processResult.error().code ==
+                    Process::ProcessRunErrorCode::Timeout;
+
+                result.error = {
+                    mapProcessError(processResult.error().code),
+                    processResult.error().message,
+                    "ProcessRunner"
+                };
+
+                return result;
+            }
+
+            RuntimeResult result;
+
+            result.exitCode = processResult->exitCode;
+            result.standardOutput =
+                std::move(processResult->standardOutput);
+
+            result.standardError =
+                std::move(processResult->standardError);
+
+            result.executionTime =
+                processResult->executionTime;
+
+            result.succeeded = result.exitCode == 0;
+
+            if (!result.succeeded)
+            {
+                result.error = {
+                    ErrorCode::ProcessExecutionFailed,
+                    "Python process exited with code " +
+                        std::to_string(result.exitCode) + ".",
+                    "Python"
+                };
+            }
+
+            return result;
         }
 
         void shutdown() noexcept
@@ -111,7 +292,6 @@ namespace Gokturk::Runtime
             }
             catch (...)
             {
-                // Conservatively report running if state cannot be inspected.
                 return true;
             }
         }
@@ -146,9 +326,11 @@ namespace Gokturk::Runtime
             }
             catch (...)
             {
-                // Prevent exceptions from escaping the execution guard.
             }
         }
+
+        ToolchainRegistry m_toolchainRegistry;
+        std::vector<ToolchainDescriptor> m_pythonInterpreters;
 
         mutable std::mutex m_activeMutex;
         std::condition_variable m_activeCondition;
@@ -300,3 +482,4 @@ namespace Gokturk::Runtime
         return m_impl && m_impl->isRunning();
     }
 }
+

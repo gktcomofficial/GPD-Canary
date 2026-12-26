@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.25)
+﻿cmake_minimum_required(VERSION 3.25)
 
 project(GokturkStudio
     VERSION 0.1.0
@@ -27,6 +27,8 @@ find_package(Qt6 REQUIRED COMPONENTS
     Core
     Gui
     Widgets
+    Concurrent
 )
 
-add_subdirectory(source)
+add_subdirectory(Studio)
+

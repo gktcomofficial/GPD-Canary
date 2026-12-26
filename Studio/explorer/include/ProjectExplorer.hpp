@@ -5,10 +5,17 @@
 #include <QWidget>
 #include <QString>
 
-class QFileSystemModel;
-class QTreeView;
-class QPaintEvent;
+namespace Gokturk::Explorer::Model
+{
+    class ExplorerFileSystemModel;
+}
 
+namespace Gokturk::Explorer::View
+{
+    class ExplorerTreeView;
+}
+
+class QPaintEvent;
 
 namespace Gokturk::Explorer
 {
@@ -36,9 +43,9 @@ namespace Gokturk::Explorer
         void initializeUi();
         void connectSignals();
 
-        QFileSystemModel* m_fileSystemModel{ nullptr };
-        QTreeView* m_treeView{ nullptr };
+        Model::ExplorerFileSystemModel* m_fileSystemModel{ nullptr };
+        View::ExplorerTreeView* m_treeView{ nullptr };
+
         QString m_rootPath;
     };
 }
-

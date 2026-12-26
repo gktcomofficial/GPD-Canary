@@ -1,7 +1,14 @@
-﻿add_library(GokturkExplorer SHARED
+add_library(GokturkExplorer SHARED
     src/ProjectExplorer.cpp
-    include/gokturk/explorer/ExplorerApi.hpp
-    include/gokturk/explorer/ProjectExplorer.hpp
+    src/ExplorerFileSystemModel.cpp
+    src/ExplorerTreeView.cpp
+    src/ExplorerStyle.cpp
+
+    include/ExplorerApi.hpp
+    include/ProjectExplorer.hpp
+    include/ExplorerFileSystemModel.hpp
+    include/ExplorerTreeView.hpp
+    include/ExplorerStyle.hpp
 )
 
 target_compile_definitions(GokturkExplorer
@@ -17,8 +24,6 @@ target_include_directories(GokturkExplorer
 target_link_libraries(GokturkExplorer
     PUBLIC
         Qt6::Widgets
-    PRIVATE
-        GokturkProfile
 )
 
 set_target_properties(GokturkExplorer PROPERTIES

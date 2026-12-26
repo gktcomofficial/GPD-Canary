@@ -82,12 +82,24 @@ if(BUILD_TESTING)
 
     target_compile_definitions(GokturkRuntimeTests
         PRIVATE
-            GOKTURK_SOURCE_DIR="${CMAKE_SOURCE_DIR}"
+            GOKTURK_RUNTIME_POLICY_DIR="${CMAKE_CURRENT_SOURCE_DIR}/compatibility/policies"
     )
 
     add_test(NAME CompatibilityPolicyLoaderTests COMMAND GokturkRuntimeTests)
     add_test(NAME ValidatorTests COMMAND GokturkValidatorTests)
     add_test(NAME RuntimeEngineTests COMMAND GokturkRuntimeEngineTests)
+    add_executable(GokturkRuntimePythonTests
+        tests/RuntimeEnginePythonTests.cpp
+    )
+
+    target_link_libraries(GokturkRuntimePythonTests
+        PRIVATE GokturkRuntime
+    )
+
+    add_test(
+        NAME RuntimeEnginePythonTests
+        COMMAND GokturkRuntimePythonTests
+    )
 
     add_executable(GokturkToolchainRegistryTests
         tests/ToolchainRegistryTests.cpp
@@ -156,3 +168,5 @@ if(WIN32 AND BUILD_TESTING)
         )
     endforeach()
 endif()
+
+

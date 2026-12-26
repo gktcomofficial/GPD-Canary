@@ -1,4 +1,4 @@
-﻿#include "gokturk/editor/EditorWidget.hpp"
+#include "gokturk/editor/EditorWidget.hpp"
 
 #include <QColor>
 #include <QPaintEvent>
@@ -208,7 +208,7 @@ namespace Gokturk::Editor
         setObjectName(QStringLiteral("editorWidget"));
 
         auto* layout = new QVBoxLayout(this);
-        layout->setContentsMargins(0, 0, 12, 0);
+        layout->setContentsMargins(0, 12, 12, 0);
         layout->setSpacing(0);
 
         auto* canvas = new QWidget(this);

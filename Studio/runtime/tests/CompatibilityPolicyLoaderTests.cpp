@@ -1,4 +1,4 @@
-#include "gokturk/runtime/compatibility/CompatibilityPolicyLoader.hpp"
+﻿#include "gokturk/runtime/compatibility/CompatibilityPolicyLoader.hpp"
 
 #include <cstdlib>
 #include <filesystem>
@@ -12,8 +12,7 @@ int main()
     CompatibilityPolicyLoader loader;
 
     const std::filesystem::path policyDirectory =
-        std::filesystem::path(GOKTURK_SOURCE_DIR) /
-        "source" / "runtime" / "compatibility" / "policies";
+        std::filesystem::path(GOKTURK_RUNTIME_POLICY_DIR);
 
     const struct
     {
@@ -55,3 +54,5 @@ int main()
 
     return EXIT_SUCCESS;
 }
+
+
